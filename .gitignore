@@ -1,0 +1,10 @@
+# Class Member Tracker .gitignore additions 
+.idea/
+out/
+build/
+.gradle/
+*.iml
+*.iws
+*.ipr
+# IntelliJ Plugin-specific
+META-INF/
